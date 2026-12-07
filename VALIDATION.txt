@@ -1,0 +1,27 @@
+SpatialForge academic project page validation
+
+Layout reference: https://peiwensun2000.github.io/mm2km/
+Verified on 2026-12-06 using the Codex in-app browser.
+
+PASS: desktop viewport 1440 x 1000; document has no horizontal overflow.
+PASS: mobile viewport 390 x 844; document has no horizontal overflow.
+PASS: all six task tabs switch images and question/answer text.
+PASS: six displayed question/answer pairs exactly match the supplied example transcription.
+PASS: literal bounding-box tags and full perspective answer render correctly.
+PASS: keyboard ArrowRight selects the next task.
+PASS: taxonomy figure opens in a dialog; Escape closes it.
+PASS: main result table retains all 17 body rows (12 models, 4 groups, 1 improvement row).
+PASS: all referenced visible image assets load.
+PASS: no browser console errors during checks.
+PASS: JavaScript syntax check.
+
+Configuration:
+- Hugging Face points to the user-supplied dataset URL.
+- GitHub remains unconfigured and visibly marked coming soon.
+- Paper URL remains unconfigured; Abstract links to the local section.
+- No fabricated release announcements, publication details, or benchmark values.
+- No deployment or public upload was performed.
+
+Typography update: verified local Source Serif 4 / Montserrat font styling, enlarged type, no desktop or mobile document overflow, and the full perspective answer on mobile. No console errors.
+
+Palette update: visually checked hero and task panel at 1280px width; no horizontal document overflow; typography unchanged.
